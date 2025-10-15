@@ -1,0 +1,13 @@
+
+services:
+  mongo:
+    image: mongo
+    restart: always
+    container_name: mongo_db
+    ports:
+      - 27017:27017
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: mongo_admin
+      MONGO_INITDB_ROOT_PASSWORD: admin@123456
+    volumes:
+      - ./db_data/:/data/db/

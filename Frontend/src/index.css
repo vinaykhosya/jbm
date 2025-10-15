@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital@1&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+body {
+  margin: 0;
+
+  font-family: "Outfit", sans-serif;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+body {
+  background-color: #f4f4fe;
+}
+
+.card-bg-image {
+  background-image: url("../public/card-image.svg");
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-size: contain;
+}
+
+/* .apexcharts-heatmap-rect {
+  rx: 10 !important;
+  ry: 10 !important;
+} */
+
+/* Add this to your CSS file */
+/* .apexcharts-heatmap-rect {
+  &[data-date-status="yesterday"] {
+    fill: #595A5B1A;
+  }
+  &[data-date-status="tomorrow"] {
+    fill: #0566FC1A;
+  }
+  &[data-date-status="future"] {
+    fill: #595A5B0D;
+  }
+  &[data-date-status="today"] {
+    fill: #16B9610D;
+  }
+} */
